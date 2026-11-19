@@ -44,6 +44,7 @@ He serves as a Program Committee member for AAAI 2026/2027 and ACM MM 2026. He a
 - *2026.09*: &nbsp;🎉🎉 One paper is accepted by NeurIPS 2026.
 - *2026.10*: &nbsp;🎉🎉 One paper is accepted by IEEE TPAMI 2026.
 - *2026.11*: &nbsp;🎉🎉 One paper is accepted by IEEE TPAMI 2026.
+- *2026.11*: &nbsp;🎉🎉 One paper is accepted by IEEE TMM 2026.
 
 
 <span class='anchor' id='-publications'></span>
@@ -147,6 +148,15 @@ He serves as a Program Committee member for AAAI 2026/2027 and ACM MM 2026. He a
 </p>
 
 <p>
+  <span class="pub-venue">TMM 2026</span>
+  <span class="pub-tag">CCF A</span>
+  Bin Luo, Laurence T. Yang, <span class="pub-author">Debin Liu*</span>, Audrey Yang, Bowen Yao and Zexi Xu.
+  <strong>Structure-Aware Discrete Hashing via Irregular Tensor Decomposition for Cross-Modal Retrieval.</strong>
+  <em>IEEE Transactions on Multimedia (TMM)</em>, 2026.
+  <span style="color: #c0392b;"><strong>(Accepted, IF: 5.9, 中科院一区 Top)</strong></span>
+</p>
+
+<p>
   <span class="pub-venue">TC 2026</span>
   <span class="pub-tag">CCF A</span>
   Shijie Lv, Ruonan Zhao, <span class="pub-author">Debin Liu*</span>, Laurence T. Yang, and Jinhua Cui.
@@ -162,15 +172,6 @@ He serves as a Program Committee member for AAAI 2026/2027 and ACM MM 2026. He a
   <strong>TPFed: When Tensor-Train Decomposition Meets Hybrid Knowledge Prototype for Resource-Adaptive Personalized Federated Learning.</strong>
   <em>IEEE Transactions on Mobile Computing (TMC)</em>, 2026.
   <span style="color: #c0392b;"><strong>(Major Revision, IF: 8.2, 中科院一区 Top)</strong></span>
-</p>
-
-<p>
-  <span class="pub-venue">TMM 2026</span>
-  <span class="pub-tag">CCF A</span>
-  Bin Luo, Laurence T. Yang, <span class="pub-author">Debin Liu*</span>, Audrey Yang, Bowen Yao and Zexi Xu.
-  <strong>Structure-Aware Discrete Hashing via Irregular Tensor Decomposition for Cross-Modal Retrieval.</strong>
-  <em>IEEE Transactions on Multimedia (TMM)</em>, 2026.
-  <span style="color: #c0392b;"><strong>(Major Revision, IF: 5.9, 中科院一区 Top)</strong></span>
 </p>
 
 <p>
