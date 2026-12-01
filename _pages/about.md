@@ -98,7 +98,7 @@ He serves as a Program Committee member for AAAI 2026/2027 and ACM MM 2026. He a
   <strong>A Simple but Efficient Method to Achieve High Performance with Extreme Sparsity.</strong>
   <em>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</em>, 
   doi: 10.1109/TPAMI.2026.3753244, 2026.
-  <span style="color: #c0392b;"><strong>(Accepted, IF: 20.4, 中科院一区 Top)</strong></span>
+  <span style="color: #c0392b;"><strong>(IF: 20.4, 中科院一区 Top)</strong></span>
 </p>
 
 <p>
@@ -436,7 +436,7 @@ He serves as a Program Committee member for AAAI 2026/2027 and ACM MM 2026. He a
 
 # 💼 Project
 
-- <span style="color: #1e40af;"><strong>National Natural Science Foundation of China (NSFC) Young Scientists Fund</strong></span> (国家自然科学基金青年项目), RMB 200,000, Principal Investigator.
+- <span style="color: #1e40af;"><strong>National Natural Science Foundation of China (NSFC) Young Scientists Fund</strong></span> (国家自然科学基金青年项目), RMB 300,000, Principal Investigator.
 
 - <span style="color: #1e40af;"><strong>China Postdoctoral Science Foundation General Program</strong></span> (中国博士后科学基金面上项目), RMB 80,000 Principal Investigator.
 
