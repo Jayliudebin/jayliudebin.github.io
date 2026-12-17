@@ -19,7 +19,7 @@ redirect_from:
 
 <span style="color: #1e40af;">**Debin Liu**</span> is an Associate Researcher and Master’s Supervisor at the School of Computer Science and Artificial Intelligence, Zhengzhou University. Born in 1997, he received his Ph.D. in Computer Architecture from Huazhong University of Science and Technology in June 2024 under the supervision of Prof. <span style="color: #1e40af;">**Laurence T. Yang** (**杨天若, Academic Vice President of Zhengzhou University, Fellow of the Canadian Academy of Engineering, Fellow of the Engineering Institute of Canada, Member of the European Academy of Sciences and IEEE Fellow**)</span>, and Under the leadership of Academician Laurence T. Yang and Professor <span style="color: #1e40af;">**Deng Xianjun**</span>’s team <span style="color: #1e40af;">(**邓贤君, a Changjiang Scholar appointed by the Ministry of Education (教育部长江学者) and Associate Dean of the School of Cyberspace Security at Huazhong University of Science and Technology**)</span>. He joined Zhengzhou University in August 2024. He has been recognized as a <span style="color: #1e40af;">**Zhongyuan Young Outstanding Young Talent (中原青年拔尖人才)**</span> and a <span style="color: #1e40af;">**Henan Provincial High-Level Talent (河南省高层次人才)**</span>. He serves on the CCF Technical Committee on Cooperative Computing and the Technical Committee on Industrial Internet of Things Technologies and Applications.
 
-His research interests include multimodal learning, deep neural network optimization, neural network compression and acceleration, efficient inference for large models, and federated learning. He has published over 40 papers in leading journals and conferences, including <span style="color: #c0392b;">*IEEE TPAMI, TIP, TPDS, TC, TMC, TIFS, TCAD, TITS, TII, ACM TOMM, IEEE Communications Surveys and Tutorials, CVPR, NeurIPS, and ICME*</span>. His work received a Best Paper Award nomination at ICME.
+His research interests include multimodal learning, deep neural network optimization, neural network compression and acceleration, efficient inference for large models, and federated learning. He has published over 40 papers in leading journals and conferences, including <span style="color: #c0392b;">*IEEE TPAMI, TIP, TPDS, TC, TMC, TIFS, TCAD, TITS, TII, ACM TOMM, IEEE Communications Surveys and Tutorials, CVPR, NeurIPS, ICLR and ICME*</span>. His work received a Best Paper Award nomination at ICME.
 
 He serves as a Program Committee member for AAAI 2026/2027 and ACM MM 2026. He also reviews for leading conferences and journals, including ACM MM, NeurIPS, AAAI, ICLR, CVPR, ICML, IEEE TIFS, TITS, TDSC, TMC, TNNLS, TII, TVT, TSUSC, and the Chinese Journal of Computers (计算机学报).
 
@@ -45,6 +45,7 @@ He serves as a Program Committee member for AAAI 2026/2027 and ACM MM 2026. He a
 - *2026.10*: &nbsp;🎉🎉 One paper is accepted by IEEE TPAMI 2026.
 - *2026.11*: &nbsp;🎉🎉 One paper is accepted by IEEE TPAMI 2026.
 - *2026.11*: &nbsp;🎉🎉 One paper is accepted by IEEE TMM 2026.
+- *2026.12*: &nbsp;🎉🎉 Three papers are accepted by ICLR 2027.
 
 
 <span class='anchor' id='-publications'></span>
@@ -109,6 +110,22 @@ He serves as a Program Committee member for AAAI 2026/2027 and ACM MM 2026. He a
   <em>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</em>,
   doi: 10.1109/TPAMI.2026.3742105, 2026.
   <span style="color: #c0392b;"><strong>(IF: 20.4, 中科院一区 Top)</strong></span>
+</p>
+
+<p>
+  <span class="pub-venue">ICLR 2027</span>
+  <span class="pub-tag">CCF A</span>
+  <span class="pub-author">Debin Liu</span>, Yongqi Gao, Ruonan Zhao, Youbin Huang, Xianjun Deng and Laurence Tianruo Yang.
+  <strong>PIDScore: A Student-Centric Adaptive Fusion Method for Knowledge Distillation.</strong>
+  <em>The Fifteenth International Conference on Learning Representations (ICLR)</em>, 2027.
+</p>
+
+<p>
+  <span class="pub-venue">ICLR 2027</span>
+  <span class="pub-tag">CCF A</span>
+  Lenan Zhang, Bingqing Liu, Zhiying Deng, Wei Liu, <span class="pub-author">Debin Liu*</span>, Jun Wang and Ruixuan Li.
+  <strong>Gradient as Behavior Fingerprint: Stable Sequential Model Editing via Gradient Drift Regularization.</strong>
+  <em>The Fifteenth International Conference on Learning Representations (ICLR)</em>, 2027.
 </p>
 
 <p>
@@ -182,6 +199,14 @@ He serves as a Program Committee member for AAAI 2026/2027 and ACM MM 2026. He a
   <em>IEEE Transactions on Image Processing (TIP)</em>,
   vol. 34, pp. 2036–2051, 2025.
   <span style="color: #c0392b;"><strong>(IF: 15.3, 中科院一区 Top)</strong></span>
+</p>
+
+<p>
+  <span class="pub-venue">ICLR 2027</span>
+  <span class="pub-tag">CCF A</span>
+  Shuai Chen, Hong Sun, Jun Feng, <span class="pub-author">Debin Liu*</span>, Bocheng Ren and Pengfei Zhang.
+  <strong>Shared yet Distinct: Rethinking Label-Scarce Vertical Federated Learning with Heterogeneity-Aware Meta-Prototype.</strong>
+  <em>The Fifteenth International Conference on Learning Representations (ICLR)</em>, 2027.
 </p>
 
 <p>
