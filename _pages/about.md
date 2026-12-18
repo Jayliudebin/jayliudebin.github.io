@@ -204,7 +204,7 @@ He serves as a Program Committee member for AAAI 2026/2027 and ACM MM 2026. He a
 <p>
   <span class="pub-venue">ICLR 2027</span>
   <span class="pub-tag">CCF A</span>
-  Shuai Chen, Hong Sun, Jun Feng, <span class="pub-author">Debin Liu*</span>, Bocheng Ren and Pengfei Zhang.
+  Shuai Chen, Hong Sun, Jun Feng, <span class="pub-author">Debin Liu</span>, Bocheng Ren and Pengfei Zhang.
   <strong>Shared yet Distinct: Rethinking Label-Scarce Vertical Federated Learning with Heterogeneity-Aware Meta-Prototype.</strong>
   <em>The Fifteenth International Conference on Learning Representations (ICLR)</em>, 2027.
 </p>
